@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://gprm.itsvg.in/api/github/profile?name=dbbitz&theme=dark" alt="Daniel Barbosa Rocha">
-</div>
-
 <h1 align="center">👋 Olá, sou Daniel Barbosa Rocha!</h1>
 
 <div align="center">
@@ -14,7 +10,7 @@
 <h2 align="center">💼 Experiência Profissional</h2>
 
 <div align="center">
-  <p>Atualmente, estou contribuindo para a evolução da plataforma DevStart na Senai Soluções Digitais, onde integro mecanismos de inteligência artificial para aumentar a receita do produto em aproximadamente 18%.</p>
+  <p>Atualmente, estou contribuindo para a evolução da plataforma DevStart na Senai Soluções Digitais</p>
 </div>
 
 ---
